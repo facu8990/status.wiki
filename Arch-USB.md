@@ -7,46 +7,6 @@
 \__/   \__/__|    \____/|___|__/_______\__|___|__/____/__/\__\  \______/\_______/|_______/
 ```
 
-- Why Arch Linux
-	- about guide
-- Before You Begin
-	- live image
-	- wired vs wifi
-	- BIOS vs UEFI
-	- secure boot
-	- localtime/UTC
-	- partitioning
-- Boot Live ISO
-	- keys/language
-- Internet
-	- wired
-	- wireless
-	- system time
-- Prepare USB
-	- wipe
-	- partition
-	- format
-- Base System
-	- mount
-	- pacstrap
-	- fstab
-- Configure System
-	- chroot
-	- locale
-	- hostname
-	- initramfs
-	- interface names
-	- journal
-	- mount options
-	- bootloader
-	- networking
-	- video drivers
-	- touchpad
-	- battery
-	- password
-	- sudo
-	- logout
-
 This page explains how to install Arch Linux on a USB key (flash drive). The end result will be a persistent installation identical to that on a normal hard drive with the goal of maximum compatibility with any machine the flash drive is boot on.
 
 Why Arch Linux?
